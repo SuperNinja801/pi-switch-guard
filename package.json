@@ -1,0 +1,12 @@
+{
+  "name": "pi-switch-guard",
+  "version": "1.0.0",
+  "description": "Confirm before /resume or /new aborts a running turn",
+  "license": "MIT",
+  "pi": {
+    "extensions": [
+      "./extensions/index.ts"
+    ]
+  },
+  "type": "module"
+}
